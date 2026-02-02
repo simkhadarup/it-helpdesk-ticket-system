@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Helpdesk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <h1>IT Helpdesk</h1>
+  <a href="tickets.html" class="btn secondary">View Tickets</a>
+</nav>
+
+<!-- Main Content -->
+<main class="container center">
+  <section class="card">
+
+    <!-- Section Header -->
+    <div class="section-header">
+      <h2>Submit Support Ticket</h2>
+      <p>Report IT issues quickly and easily</p>
+    </div>
+
+    <!-- Ticket Form -->
+    <form id="ticketForm">
+
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="name" required>
+      </div>
+
+      <div class="form-group">
+        <label>Issue Type</label>
+        <select id="issue" required>
+          <option value="">Select issue</option>
+          <option>Network</option>
+          <option>Software</option>
+          <option>Hardware</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Priority</label>
+        <select id="priority">
+          <option>Low</option>
+          <option>Medium</option>
+          <option>High</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn primary">Submit Ticket</button>
+    </form>
+
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
